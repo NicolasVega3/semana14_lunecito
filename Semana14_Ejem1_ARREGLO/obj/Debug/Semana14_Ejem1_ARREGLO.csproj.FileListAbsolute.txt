@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\semana14\Semana14_Ejem1_ARREGLO\bin\Debug\Semana14_Ejem1_ARREGLO.exe.config
+C:\Users\UPN\Desktop\semana14\Semana14_Ejem1_ARREGLO\bin\Debug\Semana14_Ejem1_ARREGLO.exe
+C:\Users\UPN\Desktop\semana14\Semana14_Ejem1_ARREGLO\bin\Debug\Semana14_Ejem1_ARREGLO.pdb
+C:\Users\UPN\Desktop\semana14\Semana14_Ejem1_ARREGLO\obj\Debug\Semana14_Ejem1_ARREGLO.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\semana14\Semana14_Ejem1_ARREGLO\obj\Debug\Semana14_Ejem1_ARREGLO.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\semana14\Semana14_Ejem1_ARREGLO\obj\Debug\Semana14_Ejem1_ARREGLO.exe
+C:\Users\UPN\Desktop\semana14\Semana14_Ejem1_ARREGLO\obj\Debug\Semana14_Ejem1_ARREGLO.pdb
+C:\Users\UPN\Desktop\semana14\Semana14_Ejem1_ARREGLO\obj\Debug\Semana14_Ejem1_ARREGLO.exe.config

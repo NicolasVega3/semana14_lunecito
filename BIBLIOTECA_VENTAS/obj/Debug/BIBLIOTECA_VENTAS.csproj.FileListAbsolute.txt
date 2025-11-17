@@ -1,0 +1,6 @@
+C:\Users\UPN\Desktop\semana14\BIBLIOTECA_VENTAS\bin\Debug\BIBLIOTECA_VENTAS.dll
+C:\Users\UPN\Desktop\semana14\BIBLIOTECA_VENTAS\bin\Debug\BIBLIOTECA_VENTAS.pdb
+C:\Users\UPN\Desktop\semana14\BIBLIOTECA_VENTAS\obj\Debug\BIBLIOTECA_VENTAS.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\semana14\BIBLIOTECA_VENTAS\obj\Debug\BIBLIOTECA_VENTAS.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\semana14\BIBLIOTECA_VENTAS\obj\Debug\BIBLIOTECA_VENTAS.dll
+C:\Users\UPN\Desktop\semana14\BIBLIOTECA_VENTAS\obj\Debug\BIBLIOTECA_VENTAS.pdb
