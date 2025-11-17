@@ -103,7 +103,11 @@ namespace BIBLIOTECA_VENTAS
                 }
                 else if (tecla == ConsoleKey.LeftArrow) 
                 {
-
+                    indice--;
+                    if (indice < 0) 
+                    {
+                        indice = menuDina.Length - 1;
+                    }
                 }
             } while (tecla!=ConsoleKey.Enter);
             
